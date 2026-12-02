@@ -4,6 +4,8 @@ My personal AI agent skills, usable by any tool that reads skills (Claude Code, 
 
 ## Skills
 
+- [`audit-deps`](skills/audit-deps/SKILL.md)
+
 Each skill's purpose and invocation mode are defined in its `SKILL.md` frontmatter.
 
 ## Installation
